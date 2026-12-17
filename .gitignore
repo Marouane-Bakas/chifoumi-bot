@@ -1,0 +1,8 @@
+# Dépendances installées par npm.
+node_modules/
+
+# Configuration locale contenant le token privé.
+.env
+
+# Journaux d'exécution.
+*.log
